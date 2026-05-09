@@ -20,7 +20,7 @@ servicios y enlaces a redes sociales.
     ├── styles/index.css      # Tokens de diseño y estilos globales
     ├── data/site.js          # ⭐ Información editable: teléfono, redes, horarios, servicios
     ├── assets/
-    │   └── dr-feliu.svg      # Ilustración placeholder del dentista (reemplazable)
+    │   └── imagenDentista.png  # Foto del Dr. Ricardo Feliú
     └── components/
         ├── Navbar.{jsx,css}
         ├── Hero.{jsx,css}
@@ -60,10 +60,10 @@ GitHub Pages o cualquier hosting estático.
 Toda la información editable vive en **`src/data/site.js`**:
 
 - `site.whatsappNumber` → número en formato internacional sin "+", sin
-  espacios. Ej: `56981829940`. Cuando esto se actualiza, todos los botones
+  espacios. Ej: `56981829994`. Cuando esto se actualiza, todos los botones
   de WhatsApp (Hero, Booking, Footer y el botón flotante) usan el nuevo número.
 - `site.whatsappDisplay` → cómo se muestra el número en pantalla
-  (ej: `+56 9 8182 9940`).
+  (ej: `+56 9 8182 9994`).
 - `site.instagram` → URL completa al perfil de Instagram.
 - `site.email` → correo de contacto.
 - `doctor` → nombre, título, biografía y bullets destacados.
@@ -79,18 +79,14 @@ Toda la información editable vive en **`src/data/site.js`**:
 
 ## Reemplazar la imagen del dentista
 
-Por defecto se incluye una **ilustración SVG placeholder** del dentista en
-`src/assets/dr-feliu.svg`. Para usar la imagen original:
+La foto actual está en `src/assets/imagenDentista.png` y se usa en
+`src/components/About.jsx`. Para cambiarla:
 
-1. Guarda la imagen como `dr-feliu.jpg` (o `.png`/`.webp`) en
-   `src/assets/`.
-2. En `src/components/About.jsx`, cambia el import:
+1. Guarda la nueva imagen en `src/assets/`.
+2. En `src/components/About.jsx`, actualiza el import:
 
    ```jsx
-   // de:
-   import drImage from '../assets/dr-feliu.svg'
-   // a:
-   import drImage from '../assets/dr-feliu.jpg'
+   import drImage from '../assets/nueva-imagen.png'
    ```
 
 Recomendación: imagen de al menos 800×1000 px en formato `.webp` para una
@@ -113,7 +109,6 @@ Ventajas:
 
 ## Próximos pasos sugeridos
 
-- Reemplazar la ilustración SVG por la foto/ilustración real del Dr. Feliú.
 - Pegar el handle real de Instagram en `site.instagram`.
 - Agregar Google Analytics o Meta Pixel para medir conversiones.
 - Considerar habilitar reserva con disponibilidad real (Calendly, SimplyBook,
