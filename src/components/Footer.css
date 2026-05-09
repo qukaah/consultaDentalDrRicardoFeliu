@@ -1,0 +1,107 @@
+.footer {
+  background: var(--gray-900);
+  color: #cbd5e1;
+  padding-top: 64px;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 36px;
+  padding-bottom: 48px;
+}
+@media (max-width: 900px) { .footer__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 540px) { .footer__grid { grid-template-columns: 1fr; gap: 28px; } }
+
+.footer h4 {
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: .82rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+  font-weight: 700;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+}
+.footer__brand strong {
+  font-family: var(--font-display);
+  color: #fff;
+  font-size: 1.3rem;
+}
+.footer__brand em {
+  font-style: normal;
+  font-size: .82rem;
+  color: var(--brand-300);
+  letter-spacing: .04em;
+  margin-top: 2px;
+}
+
+.footer__about {
+  margin-top: 12px;
+  color: #94a3b8;
+  font-size: .94rem;
+  max-width: 320px;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+.footer__social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.06);
+  color: #cbd5e1;
+  border: 1px solid rgba(255,255,255,.08);
+  transition: transform var(--transition), background var(--transition), color var(--transition), border-color var(--transition);
+}
+.footer__social:hover {
+  background: var(--brand-600);
+  color: #fff;
+  border-color: var(--brand-600);
+  transform: translateY(-2px);
+}
+
+.footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.footer__list li {
+  display: flex;
+  flex-direction: column;
+  font-size: .94rem;
+  color: #94a3b8;
+}
+.footer__list li strong {
+  color: #fff;
+  font-weight: 600;
+  font-size: .98rem;
+  margin-bottom: 2px;
+}
+.footer__contact a { color: #cbd5e1; }
+.footer__contact a:hover { color: #fff; }
+
+.footer__bar {
+  border-top: 1px solid rgba(255,255,255,.08);
+  padding: 18px 0;
+  font-size: .82rem;
+  color: #64748b;
+}
+.footer__bar-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" role="img" aria-label="Ilustración del Dr. Ricardo Feliú">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfdbfe"/>
+      <stop offset="1" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="mask" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="600" rx="24" fill="url(#bg)"/>
+  <!-- Frame -->
+  <rect x="60" y="80" width="160" height="110" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="140" y="120" text-anchor="middle" font-family="Playfair Display, serif" font-size="14" fill="#334155" font-weight="700">Universidad de Chile</text>
+  <text x="140" y="142" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#64748b">Cirujano Dentista</text>
+  <text x="140" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#64748b">Dr. Ricardo Feliú</text>
+  <line x1="80" y1="175" x2="200" y2="175" stroke="#94a3b8" stroke-width="1"/>
+  <!-- Lamp -->
+  <circle cx="380" cy="120" r="22" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="380" y1="142" x2="380" y2="200" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="380" y1="200" x2="340" y2="240" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Body / coat -->
+  <path d="M120 600 L120 360 Q120 280 240 280 Q360 280 360 360 L360 600 Z" fill="url(#coat)"/>
+  <!-- Coat collar -->
+  <path d="M180 320 L240 360 L300 320 L240 290 Z" fill="#fff"/>
+  <!-- Pocket -->
+  <rect x="270" y="380" width="80" height="60" rx="4" fill="rgba(255,255,255,.4)" stroke="#60a5fa" stroke-width="1"/>
+  <text x="310" y="404" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#1e3a8a" font-weight="700">Dr. R. Feliú</text>
+  <text x="310" y="420" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#1e40af">Odontología</text>
+  <!-- Stethoscope -->
+  <path d="M210 320 Q200 380 220 420 Q230 440 210 470" stroke="#475569" stroke-width="3" fill="none"/>
+  <path d="M270 320 Q280 380 260 420 Q250 440 270 470" stroke="#475569" stroke-width="3" fill="none"/>
+  <circle cx="270" cy="475" r="10" fill="#475569"/>
+  <!-- Neck -->
+  <rect x="220" y="240" width="40" height="50" fill="#fcd5b5"/>
+  <!-- Head -->
+  <circle cx="240" cy="210" r="60" fill="#fcd5b5"/>
+  <!-- Hair -->
+  <path d="M180 200 Q180 150 240 145 Q300 150 300 200 Q295 175 270 168 Q260 178 240 178 Q220 178 210 168 Q190 175 180 200 Z" fill="#475569"/>
+  <path d="M186 200 Q190 195 196 197" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M285 200 Q288 195 293 197" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <!-- Glasses -->
+  <circle cx="220" cy="208" r="14" fill="#fff" fill-opacity=".5" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="260" cy="208" r="14" fill="#fff" fill-opacity=".5" stroke="#1e293b" stroke-width="2"/>
+  <line x1="234" y1="208" x2="246" y2="208" stroke="#1e293b" stroke-width="2"/>
+  <!-- Mask -->
+  <path d="M198 225 Q240 250 282 225 L282 260 Q240 280 198 260 Z" fill="url(#mask)" stroke="#7dd3fc" stroke-width="1.5"/>
+  <line x1="198" y1="240" x2="282" y2="240" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="2 3"/>
+  <!-- Mirror tool in left hand -->
+  <g transform="translate(160 410) rotate(-25)">
+    <rect x="-2" y="-40" width="4" height="60" rx="2" fill="#94a3b8"/>
+    <circle cx="0" cy="-46" r="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  </g>
+  <!-- Probe in right hand -->
+  <g transform="translate(330 410) rotate(20)">
+    <rect x="-2" y="-50" width="4" height="60" rx="2" fill="#cbd5e1"/>
+    <path d="M0 -50 L-3 -60 L0 -65 L3 -60 Z" fill="#94a3b8"/>
+  </g>
+  <!-- Hands (gloves) -->
+  <ellipse cx="160" cy="420" rx="20" ry="14" fill="#bae6fd"/>
+  <ellipse cx="330" cy="420" rx="20" ry="14" fill="#bae6fd"/>
+</svg>

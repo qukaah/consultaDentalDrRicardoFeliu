@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Test-Path \"c:\\\\Users\\\\ffeli\\\\Documents\\\\Claude\\\\Projects\\\\Página consulta dental\\\\node_modules\\\\caniuse-lite\\\\dist\\\\unpacker\\\\feature.js\")"
+    ]
+  }
+}
